@@ -10,4 +10,4 @@ This wiki serves as an accompaniment to The Undernet, a web-game prototype creat
 
 ***
 
-[banner.txt](https://github.com/kahnivore/theinternet/files/11263000/banner.txt)
+
