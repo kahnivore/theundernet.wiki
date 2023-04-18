@@ -1,0 +1,1 @@
+This will describe the game/serve as a guide i.e. how to play step by step from start to finish. It will also include some background on the characters
