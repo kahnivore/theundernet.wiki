@@ -1,4 +1,4 @@
-1. Core Concept 
+1. [Core Concept](https://github.com/kahnivore/theinternet/wiki/About#core-concept) 
 2. Motivations
 3. Form
 4. Why a wiki 
