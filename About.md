@@ -1,5 +1,3 @@
-# **About**
-
 1. Core Concept 
 2. Motivations
 3. Form
