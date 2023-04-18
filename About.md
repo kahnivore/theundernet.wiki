@@ -1,4 +1,12 @@
-**research question and motivations
+# **About**
+
+1. Core Concept 
+2. Motivations
+3. Form
+4. Why a wiki 
+
+
+## Core Concept 
 
 'The Undernet' is a browser game that necessitates players to use the developer tools as part of its game-play. 
 
