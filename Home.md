@@ -10,4 +10,8 @@ This wiki serves as an accompaniment to The Undernet, a web-game prototype creat
 
 ***
 
+### **What is The Undernet?**
 
+***
+The Undernet is a web game that requires user interaction with the developer tools in order to advance a narrative - a romantic encounter between two computer outcasts, Clippy the Office Assistant and the Internet Explorer. 
+***
