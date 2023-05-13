@@ -6,13 +6,13 @@ The title shows, and on-click it changes to a basketball hoop with the 'the' fro
 
 In the console panel, **Clippy's brain** can be found. It offers assistance and explains that clicking on the main web page will further narrative as well as prompt Clippy's brain to offer more tips. 
 
-On the main page we see a door - Clippet's house (Clippet is Clippy's full name - Microsoft never actually called Clippy 'Clippy'). If the door is clicked on, an alert displays that says that Clippy can't hear you because of the loud vaporwave music she's blasting- we'll have to find another way into the room. 
+On the main page we see a door - Clippet's house (Clippet is Clippy's full name - Microsoft never actually called Clippy 'Clippy'). If the door is clicked on, an alert displays that says that Clippy can't hear youbecause of the loud vaporwave music she's blasting- we'll have to find another way into the room. 
 
 The narrative below sets the scene: it's 2021 and Microsoft recently announced the return of Clippy after a tweet that they would bring her back if the tweet were to get 20000 likes (which it did). The story _here_ is that Clippy saw this tweet and got really excited about returning, being needed again. But it turns out that what her return looked like in reality was introducing a Clippy 'emoji' into Microsoft teams. 
 
 With enough clicks, Clippy's brain reveals that the password is "chelseamanning()" - this must be typed into the console and on pressing enter, we'll be inside the room.
 
-**Chapter 1 - the dildo: **
+**Chapter 1 - the dildo:**
 
 We arrive to find Clippy in a minimal room, just a bed and a window. Clippy immediately asks _you_ for help - to retrieve the dildo from under her bed. This prompts the user to edit the CSS styling of an element to move the dildo above the bed. To do this - click on the 'select element' button (it's on the top left corner of the developer tools) and click on the dildo to view its attributes. Clippy's brain instructs to change the 'bottom' value to 25%. Upon doing so, we see Clippy using with the dildo. 
 
@@ -30,6 +30,14 @@ The internet explorer arrives on an e-bike which Clippy remarks on. They have a 
 
 **Chapter 4 - setting the mood:**
 
-We are told that the strawberries were left close to the cookies. We are told the cookies can be found in the storage tab 
+We are told that the strawberries were left close to the cookies. We are told the cookies can be found in the storage tab. Upon navigating to the cooking 'strawberry' we must change the value to a value greater than zero to spawn the number of strawberries of our choosing. To change the value, simply double click on the cookie value and enter a new one. 
+
+Once the strawberries are spawned on the screen, Clippy asks us to fix the mood of the lighting by turning off the fluorescent lights. We now know that she's trying to get us out of earshot again. This requires us to go back to the inspector panel and delete the 'fluorescent lights' node. This node is located within the main <body> tag, under the game-box container, towards the bottom. To delete it, right click on it and select 'delete node'.
+
+**Chapter 5 - climax:**
+
+Deleting the lights causes the colors on the screen to change. We encounter Clippy and the Internet Explorer having sex and exchanging dialogue not realizing you've 'returned'. 
+
+
  
 
