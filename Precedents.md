@@ -3,3 +3,9 @@ I didn't actually find any games that incorporated the developer tools as part o
 While conceptualizing the game I was thinking a lot of about an earlier internet era - partly because my 'characters' are from that time, and then also because I wanted to use vanilla java-script, reminiscent of an early web. This made me think of early internet games such Notpron. I played a bit of this and realized I wanted to draw from it. 
 
 Notpron is 
+
+
+Her Story 
+
+
+https://clickclickclick.click/#deeb9cc5c7d0791e759dd9cb97fe5948
