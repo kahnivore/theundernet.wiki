@@ -16,4 +16,6 @@ I've been thinking more and more about the idea of translation and code. A softw
 
 -- why a wiki
 
+-- clippy's brain - i wanted to show clippy's being bad at stuff, both with the brain and then separately through like, thinking you are gone etc
+
 -- why firefox 
