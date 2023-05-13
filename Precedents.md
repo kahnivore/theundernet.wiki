@@ -1,3 +1,5 @@
-This will contain introductions to projects that I felt were relevant/that had one or more elements I wanted to draw from 
+I didn't actually find any games that incorporated the developer tools as part of the game play. It's not particularly surprising that not a lot of games do this as it really means the potential for players breaking the game is high. It also requires players that are willing to engage with the tools which might be a barrier for some people. There are many games however that incorporate programming, or having the player read from the console/look in the source code for clues etc. 
 
-Todo: include her story, notpron, neocities
+While conceptualizing the game I was thinking a lot of about an earlier internet era - partly because my 'characters' are from that time, and then also because I wanted to use vanilla java-script, reminiscent of an early web. This made me think of early internet games such Notpron. I played a bit of this and realized I wanted to draw from it. 
+
+Notpron is 
