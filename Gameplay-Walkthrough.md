@@ -28,7 +28,7 @@ Clippy's grindr profile is getting lots of hits because she hasn't been on Grind
 
 The internet explorer arrives on an e-bike which Clippy remarks on. They have a heart to heart about having been replaced at their jobs. The internet explorer starts saying something and Clippy cuts them off - tells you to get some chocolate-covered strawberries to make the mood more romantic. Clippy then starts speaking to the internet explorer thinking that you've left. She reveals that she was just using you to get the internet explorer into the room and that they know each other quite well, that they've been plotting something (although they did originally meet on Grindr). 
 
-### Chapter 4 - setting the mood:
+### Chapter 4 - Setting the Mood:
 
 We are told that the strawberries were left close to the cookies. We are told the cookies can be found in the storage tab. Upon navigating to the cooking 'strawberry' we must change the value to a value greater than zero to spawn the number of strawberries of our choosing. To change the value, simply double click on the cookie value and enter a new one. 
 
