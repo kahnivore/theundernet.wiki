@@ -1,6 +1,6 @@
  ## Core Concept 
 
-A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology. 
+A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology, to learn things I could've learned years ago but didn't feel I could, and to be more intentional in the future around what technology I choose to use. 
 
 
 ## Title 
