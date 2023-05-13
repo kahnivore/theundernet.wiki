@@ -1,4 +1,4 @@
-
+### ## # 
 ## Core Concept 
 
 A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology. 
