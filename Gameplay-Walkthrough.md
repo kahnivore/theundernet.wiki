@@ -1,6 +1,6 @@
 The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**).
 
-**Prologue - breaking in:**
+###Prologue - breaking in:
 
 The title shows, and on-click it changes to a basketball hoop with the 'the' from the title underneath it. This is meant to be a translation of the title, 'the' under a 'net'. The words 'Press F12' are written in this image, which prompts the user to open the developer tools. 
 
@@ -16,7 +16,7 @@ With enough clicks, Clippy's brain reveals that the password is "chelseamanning(
 
 We arrive to find Clippy in a minimal room, just a bed and a window. Clippy immediately asks _you_ for help - to retrieve the dildo from under her bed. This prompts the user to edit the CSS styling of an element to move the dildo above the bed. To do this - click on the 'select element' button (it's on the top left corner of the developer tools) and click on the dildo to view its attributes. Clippy's brain instructs to change the 'bottom' value to 25%. Upon doing so, we see Clippy using with the dildo. 
 
-**Chapter 2 - grindr login:**
+### Chapter 2 - grindr login:
 
 Upon click we learn that the dildo is unsatisfactory to Clippy. She decides to find someone on Grindr - saying she needs someone to tell her what to do. This is a reference to the DOM - document object model - the structure of the web document - but a play on how in this universe Clippy wants someone to help her instead of having to be the one of service. 
 
