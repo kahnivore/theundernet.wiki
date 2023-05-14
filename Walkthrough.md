@@ -1,6 +1,6 @@
 **Note: I have added [TODO:]'s below which are just reminders to add revisions I intend to make to make the game more [accessible](https://github.com/kahnivore/theundernet/wiki/About#accessibility) and explicit in its tutorialization
 
-The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**).
+The game starts with an alert letting the user know to use Firefox browser (see [why](https://github.com/kahnivore/theundernet/wiki/About#why-firefox) ).
 
 ### Prologue - Breaking In:
 
