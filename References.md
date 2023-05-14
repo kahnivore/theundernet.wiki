@@ -21,3 +21,6 @@ Used for ASCII art reference, as well as used a few pieces of the art (credited 
 
 The most useful resource for actually creating this game on a technical level. It contains a multitude of documentation and resources for creating a website. This is one of the reasons I chose Firefox browser - their commitment to teaching and sharing of knowledge.
 ***
+
+*A lot of the 'research' here involved chatting to people about this idea, about the web, technology etc. 
+Special thanks to Violet, Lindsay, Jon, Jane, Gabriel, Luca, Jonny and Jason for your input, as well as my classmates and whomever else I may have ambiently spoken to about this 
