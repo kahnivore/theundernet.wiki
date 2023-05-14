@@ -27,7 +27,7 @@ Upon click we learn that the dildo is unsatisfactory to Clippy. She decides to f
 She asks you to log into her old Grindr account. Clippy's brain tells you the login details are super secret and not stored there but can be found in the inspector panel, in the DOM tree. Upon navigating to the inspector panel we find the login details are username: "clippet@hotmail.com" and password "seekingdom69". These are then to be typed into the input box on the screen and upon pressing submit Clippy is logged into Grindr. Note, you can click on the little downward facing arrows in the inspector to view collapsed code [TODO: add this hint to game]. 
 ***
 
-### Chapter 3 - the Arrival of the Internet Explorer:
+### Chapter 3 - The Arrival:
 
 Clippy's grindr profile is getting lots of hits because she hasn't been on Grindr in ages. Very quickly, she finds someone who wants to come over. She says they sound quite nerdy but that they're really close by, only a hyperlink away. They arrive almost immediately and ring the doorbell - we are tasked with unlocking the door. This time, Clippy's brain doesn't have the unlock code. If we type the old one in the console we see that this password has expired. Instead, we are told we must navigate to the Netowork panel where a network request has been sent - to view it, click on the request and then on the 'response' tab to find the new password. We progress upon entering the new password, "kasdjfasdfj()", into Clippy's brain. 
 
