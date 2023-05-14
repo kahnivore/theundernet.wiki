@@ -1,6 +1,7 @@
 ### Bibliography
 
-Campanelli, Vito. Web Aesthetics: How Digital Media Affect Culture and Society. Translated by Francesco Bardo. Rotterdam: NAi Publishers, 2010. 
+Campanelli, Vito. Web Aesthetics: How Digital Media Affect Culture and Society. Translated by Francesco Bardo. Rotterdam: NAi Publishers, 2010.
+ 
 This book was a large inspiration for this project - particularly with regards to talking about how a lot of websites follow certain conventions despite that there are infinite ways webpages could look and be interacted with. Also with regards to the hyperlinked nature of the web being synonymous with an associative way of thinking. 
 ***
 
