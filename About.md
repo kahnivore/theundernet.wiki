@@ -14,7 +14,7 @@ It felt important to me to go back to basics with this. I'd never made a website
 
 I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
 
-## Why a wiki
+## Why a wiki?
 
 Using a wiki to document the project felt like the neatest possible option. The project is already being housed and deployed from Github and every Github repository comes with a wiki, which means that all the different components of the project are now contained. Wikis are also editable enabling me to keep this documentation up-to-date with any revisions I might make on the game. Lastly, there's something funny and almost satirical about making a wiki for a tiny game - but, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
 
