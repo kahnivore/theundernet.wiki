@@ -8,21 +8,27 @@ _The Undernet_ feels like the perfect title for this game. The idea of what is '
 
 ## Software
 
-It felt important to me to go back to basics with this. I've never made a website before, and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta - felt like the right choice as an allusion to the early web; and perhaps more importantly there was something empowering about doing it this way, as opposed to
+It felt important to me to go back to basics with this. I'd never made a website before and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta, felt like the right choice as an allusion to an early web. Perhaps more importantly, there was something empowering about doing it this way, deliberately, piece by piece. 
 
 ## Why Firefox?
 
-I have an alert at the start of the game that asks players to switch to use Firefox browser if they aren't already using it. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally so. Making this choice feels in keeping with the  
-
-## Accessibility 
-
-I wanted this game to 'feel' somewhat like an early internet puzzle game without really being one. This game is really about empowering individuals to use technology and so it needed to be accessible to people who have never coded before. A lot of puzzle games pride themselves on being really difficult - but I wanted to guide the user through the experience - to demonstrate that anyone could interact with these tools.
-
-I did this by separating calling the console panel _Clippy's brain_. Here I could provide specific instructions on how to proceed in the game (although this still needs polish). Users hated Clippy for being annoying and unhelpful - and Microsoft used this to advertise Windows XP which turned Clippy off by default. They made a series of anti-clippy flash animations, as though they weren't the ones who made Clippy. I wanted this separation to be a demonstration of how big corporations can enforce that someone play a role in order to survive - and then show the effects of that by showing Clippy in a bad way. 
+I have an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
 
 ## Why a wiki
 
-Using a wiki to write about this project seemed like the neatest solution. The project is already being deployed from Github and every Github comes with a free wiki. Wiki's are editable 
+Using a wiki to write about this project felt like the neatest solution. The project is already being housed and deployed from Github and every Github repository comes with a wiki, which means that all the different components of the project are now contained. Wikis are also editable which means that if I make updates to the game I can keep this documentation up-to-date alongside it. Lastly, there's also something funny and almost satirical about making a wiki for a tiny game - but again, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
+
+
+## Accessibility 
+
+I wanted this game to _feel_ somewhat like an early internet puzzle game without really being one. This game is really about empowering individuals to engage with technology and so it aims to be accessible to people who aren't developers and who don't necessarily play a lot of puzzle games (or many games at all). A lot of puzzle games pride themselves in being really difficult - but I wanted to guide the user through the experience as explicitly as possible to demonstrate that these tools exist and anyone technically has access to them and the capacity to engage with them. I don't think I've necessarily achieved this (yet) - I still need to add a lot of hints and do more user-testing to properly realize this, but that's the intention anyway. Hints are provided in the Console panel, which in the game is referred to as Clippy's brain
+
+## Clippy's Brain
+
+Users hated Clippy for being annoying and unhelpful - and Microsoft used this to advertise Windows XP which turned Clippy off by default. They made a series of anti-clippy flash animations, as though they weren't the ones who made Clippy. I wanted this separation to be a demonstration of how big corporations can enforce that someone play a role in order to survive - and then show the effects of that by showing Clippy in a bad way. 
+
+
+
 
 ## Art Style:
 
