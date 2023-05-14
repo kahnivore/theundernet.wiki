@@ -13,7 +13,7 @@ _The Undernet_ is a web game that requires user interaction with the developer t
 
 ### **Research Statement**
 
-The internet is a powerful and accessible open-source tool. My hypothesis is that despite how present the internet has become in our lives, the majority of people don't understand the extent of its functionality and usefulness, a lot of which is accessed through the developer tools. _The Undernet_ suggests that these tools are not only useful for developers, and perhaps using them should become a more ubiquitous practice. More broadly this extends to the idea that technology is a tool, the effects of which depend on how it is wielded. Empowering people to have more dexterity around the technology they engage with on a daily basis seems like an important stepping stone towards a more balanced distribution of power in a increasingly technological era. 
+The internet is a powerful and accessible open-source tool. My hypothesis is that despite how present the internet has become in our lives, the majority of people don't understand the extent of its functionality and usefulness, a lot of which is accessed through the developer tools. _The Undernet_ suggests that these tools are not only useful for developers, and perhaps using them should become a more ubiquitous practice. More broadly this extends to the idea that technology is a tool, the effects of which depend on how it is wielded. Empowering people to have more dexterity around the technology they engage with on a daily basis feels like an important stepping stone towards a more balanced distribution of power in an increasingly technological era. 
 ***
 
 ### **Where can i play The Undernet?**
