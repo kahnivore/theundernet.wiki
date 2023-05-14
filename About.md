@@ -1,6 +1,6 @@
  ## Core Concept 
 
-A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology, to learn things I could've learned years ago but didn't feel I could, and to be more intentional in the future around what technology I choose to use. 
+A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology, to learn things I could've learned years ago but didn't feel I could, and to be more intentional in the future around what technology I choose to use. It's a reminder that I can investigate whatever I don't know and that I have an impact (if only very small) on the shape of future technologies.
 
 ## Title 
 
@@ -8,16 +8,15 @@ _The Undernet_ feels like the perfect title for this game. The idea of what is '
 
 ## Software
 
-It felt important to me to go back to basics with this. I'd never made a website before and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta, felt like the right choice as an allusion to an early web. Perhaps more importantly, there was something empowering about doing it this way, deliberately, piece by piece. 
+It felt important to me to go back to basics with this. I'd never made a website before and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta, felt like the right choice as an allusion to the early web thematically relevant to the content. Perhaps more importantly, there was something empowering about doing it this way, deliberately, piece by piece. 
 
 ## Why Firefox?
 
-I have an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
+I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
 
 ## Why a wiki
 
-Using a wiki to write about this project felt like the neatest solution. The project is already being housed and deployed from Github and every Github repository comes with a wiki, which means that all the different components of the project are now contained. Wikis are also editable which means that if I make updates to the game I can keep this documentation up-to-date alongside it. Lastly, there's also something funny and almost satirical about making a wiki for a tiny game - but again, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
-
+Using a wiki to document the project felt like the neatest possible option. The project is already being housed and deployed from Github and every Github repository comes with a wiki, which means that all the different components of the project are now contained. Wikis are also editable enabling me to keep this documentation up-to-date with any revisions I might make on the game. Lastly, there's something funny and almost satirical about making a wiki for a tiny game - but, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
 
 ## Accessibility 
 
