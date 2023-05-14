@@ -16,22 +16,27 @@ It felt important to me to go back to basics with this. I'd never made a website
 ### Why Firefox?
 
 I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
+***
 
 ### Why a wiki?
 
 Using a wiki to document the project felt like the neatest possible option. The project is already being housed in and deployed from Github, and every Github repository comes with a wiki - which means that all the different components of the project are now contained. Wikis are also editable enabling me to keep this documentation up-to-date with any revisions I might make on the game. Lastly, there's something funny and almost satirical about making a wiki for a tiny game - but, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
+***
 
 ### Accessibility 
 
 I wanted this game to _feel_ somewhat like an early internet puzzle game without really being one. This game is really about empowering individuals to engage with technology and so it aims to be accessible to people who aren't developers and who don't necessarily play a lot of puzzle games (or many games at all). A lot of puzzle games pride themselves in being really difficult - but I wanted to guide the user through the experience as explicitly as possible to demonstrate both that these tools exist and that anyone technically has access to them and the capacity to engage with them. I don't think I've necessarily achieved this (yet) - I still need to add a lot of hints and do more user-testing to properly realize this, but that's the intention anyway. Hints are provided in the Console panel, which in the game is referred to as [_Clippy's Brain_](https://github.com/kahnivore/theundernet/wiki/About#clippys-brain)
+***
 
 ### Clippy's Brain
 
 Clippy was an early feature of Microsoft Office - an intelligent user interface designed to help users navigate the software. There were many different faces of office assistants but Clippy is the most commonly remembered because it was the default. Users hated Clippy for being annoying and unhelpful - and Microsoft used this fact to advertise Windows XP, in which the office assistant feature was no longer set to be on by default. They made a 3-part series of [anti-Clippy Flash animations](https://www.youtube.com/watch?v=tu_Pzuwy-JY), almost as if they weren't responsible for creating Clippy. I decided to have the console panel be referred to as _Clippy's Brain_ - i.e. a module or microchip installed in Clippy allow her to provide assistance, removing the responsibility from Clippy and putting it back on the corporation. I wanted this separation to be a subtle reference to how big corporations can enforce that someone play a unsavory role in order to survive - and then allude to the effects of that by showing Clippy's character being in a bad way. It also meant that I could over-provide hints - tonally being annoying and persistent is in keeping with the character.
+***
 
 ### Narrative
 
 The narrative is broken down in more detail in the [walkthrough](https://github.com/kahnivore/theundernet/wiki/Walkthrough) section, but basically I wanted it to be light and entertaining to provide motivation to continue the play experience and to contrast the more serious subject matter. I also wanted to show that the characters were more aware of their plight than we might've assumed at the beginning and are fighting back against the system, to reinforce the idea of empowerment. I also (and this is not very explicit) decided to represent Clippy as a trans woman and the Internet Explorer as non-binary, because, on some level, why wouldn't they be. In the current wave of anti-trans legislation and propaganda it feels important for anything I make to have at least some kind of trans agenda; and trans people in particular could benefit from individual empowerment with regards to technology, especially in the realms of security and managing safe networks for community organizing. 
+***
 
 ### Art Style
 
