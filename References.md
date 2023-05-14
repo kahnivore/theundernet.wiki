@@ -26,7 +26,7 @@ The most useful resource for actually creating this game on a technical level. I
 
 ### Credits
 
-*A lot of the 'research' here involved chatting to people about this idea, about the web, technology etc. 
+Much of the 'research' here involved chatting to people about this idea, about the web, technology etc. 
 Special thanks to Violet, Lindsay, Jon, Jane, Gabriel, Luca, Jonny and Jason for your input, as well as my classmates and whomever else I may have ambiently spoken to about this 
 
 ***
