@@ -20,7 +20,7 @@ My resultant code is extremely messy and not cleverly written which I appreciate
 
 ### Why Firefox?
 
-I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
+I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
 ***
 
 ### Why a wiki?
