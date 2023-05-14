@@ -42,6 +42,10 @@ Deleting the lights causes the colors on the screen to change. We encounter Clip
 
 ### Epilogue - Conquered by Clippy:
 
-We are redirected to two websites: an Amazon page to a [erotic fiction about Clippy](https://www.amazon.com/Conquered-Clippy-Erotic-Digital-Desires-ebook/dp/B00UJ01WBW) and a [list of 2023 tech layoffs](https://techcrunch.com/2023/05/12/tech-industry-layoffs/) of major corporations
+We are redirected to two websites: an Amazon page to a [erotic fiction about Clippy](https://www.amazon.com/Conquered-Clippy-Erotic-Digital-Desires-ebook/dp/B00UJ01WBW) and a [list of 2023 tech layoffs](https://techcrunch.com/2023/05/12/tech-industry-layoffs/) of major corporations.
+
+
+[TODO: add tutorial about refreshing game if it breaks
+Add state to restore game to where the user left off on reload (and give a choice to restart or keep progress)]
 
 
