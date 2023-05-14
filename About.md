@@ -16,6 +16,7 @@ It felt important to me to go back to basics with this. I'd never made a website
 ### Code
 
 My resultant code is extremely messy and not cleverly written which I appreciate to some degree because it demonstrates that you don't need to be able to write perfect code for something to exist or function. I would however like to edit it to be able to store state to be able to 'save' progress on refresh, which will require some restructuring. This feels important because the nature of encouraging players to edit the document means that the game is easy to break. I would also like to edit the code stylistically, to include some story elements, or at least 'flavor' to the code seeing as though I'm encouraging people to look at it. 
+***
 
 ### Why Firefox?
 
