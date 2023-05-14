@@ -1,14 +1,14 @@
-Note: I have added TODO's below which are just reminders to add revisions I intend to make to make the game more accessible and explicit
+Note: I have added TODO's below which are just reminders to add revisions I intend to make to make the game more [accessible](https://github.com/kahnivore/theundernet/wiki/About#accessibility)and explicit
 
-The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**). Click 'ok' to continue. 
+The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**).
 
 ### Prologue - Breaking In:
 
-The title shows, and on-click it changes to a basketball hoop with the 'the' from the title underneath it. This is meant to be a translation of the title, 'the' under a 'net'. The words 'Press F12' are written in this image, which prompts the user to open the developer tools. If nothing happens when you hit 'F12', consult [this guide](https://firefox-source-docs.mozilla.org/devtools-user/). TODO: be more 
+The title _The Undernet_ animates in. Click anywhere on the page to advance. It now displays a basketball hoop with the 'the' from the title underneath it. This is meant to be a translation of the title, 'the' under a 'net'. The words 'Press F12' are written in this image, which prompts the user to open the developer tools. If nothing happens when you hit 'F12', consult [this guide](https://firefox-source-docs.mozilla.org/devtools-user/). TODO: be more 
 
 In the console panel, **Clippy's brain** can be found. It offers assistance and explains that clicking on the main web page will further narrative as well as prompt Clippy's brain to offer more tips. 
 
-On the main page we see a door - Clippet's house (Clippet is Clippy's full name - Microsoft never actually called Clippy 'Clippy'). If the door is clicked on, an alert displays that says that Clippy can't hear youbecause of the loud vaporwave music she's blasting- we'll have to find another way into the room. 
+On the main page we see a door - Clippet's house (Clippet is Clippy's full name - Microsoft never actually called Clippy 'Clippy'). If the door is clicked on, an alert displays that says that Clippy can't hear you because of the loud vaporwave music she's blasting- we'll have to find another way into the room. 
 
 The narrative below sets the scene: it's 2021 and Microsoft recently announced the return of Clippy after a tweet that they would bring her back if the tweet were to get 20000 likes (which it did). The story _here_ is that Clippy saw this tweet and got really excited about returning, being needed again. But it turns out that what her return looked like in reality was introducing a Clippy 'emoji' into Microsoft teams. 
 
