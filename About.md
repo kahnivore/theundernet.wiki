@@ -2,20 +2,17 @@
 
 A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology, to learn things I could've learned years ago but didn't feel I could, and to be more intentional in the future around what technology I choose to use. 
 
-
 ## Title 
 
-_The Undernet_ seemed like the perfect title for this game. The idea of what is 'underneath' the internet, or any piece of technology is interesting to me. What is the internet made of? What are it's bones? This can be very easily demonstrated with a simple website in the developer tools or by pressing 'ctrl u' to view the source code. I've been thinking more and more about the idea of translation and code. The website that users engage with could be viewed as a translation of the code that underlies it. As with any translation, meaning is carried through from one to the other, and imbued in any meaning is culture. This means that the technology we use is significant, as well as the way we write code. What then, does it mean to have code written by platforms like Chat GPT and how does that shine through in its translation? 
-
-Currently my code itself is very messy - which is in some ways perfect - as a prototype made by someone who's never made a website before. I'd like to polish it and have the code contain some narrative itself - i.e. by renaming methods and variables and adding comments, but I'm unsure if this is really necessary. 
+_The Undernet_ feels like the perfect title for this game. The idea of what is 'underneath' the internet, or any piece of technology is interesting to me. What is the internet made of? If a document is its body, what are its bones? This can be very easily demonstrated with a simple website by viewing its source code. I've been thinking more and more about the idea of code as translation: the web interface (or any interface) could be viewed as a translation of the code that underlies it. As with any translation, meaning is carried through from one to the other, and imbued in it - culture. In this configuration, the technology we use is significant; as well as the way we write code. What then does it mean to use propriety software owned by large corporations? What does it mean to have Chat GPT write code? 
 
 ## Software
 
-It was important to me to go back to basics with this. I wanted to try write a website in the most bare bones way - as my first website - before I looked into using any other software tools that are commonly used today. This kind of 'vanilla' javascript, html and css, the internet trifecta - felt like the right choice for the 'early internet' reference because that's how it used to be - and perhaps more importantly there was something empowering about doing it this way - instead of just using the technology that someone else tells you to use/what everyone is using. If I can understand the basics then I can be more intentional about what technology I choose to use. 
+It felt important to me to go back to basics with this. I've never made a website before, and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta - felt like the right choice as an allusion to the early web; and perhaps more importantly there was something empowering about doing it this way, as opposed to
 
 ## Why Firefox?
 
-It was important that all the software used in this was open-source. I chose Firefox browser to make this in because it is open source and is well documented. It might actually work in other browsers but I haven't had time to test it, and don't really feel this is necessary. 
+I have an alert at the start of the game that asks players to switch to use Firefox browser if they aren't already using it. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally so. Making this choice feels in keeping with the  
 
 ## Accessibility 
 
