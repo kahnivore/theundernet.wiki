@@ -54,5 +54,3 @@ We are redirected to two websites: an Amazon page to a [erotic fiction about Cli
 
 [TODO: add tutorial about refreshing game if it breaks
 Add state to restore game to where the user left off on reload (and give a choice to restart or keep progress)]
-
-
