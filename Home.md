@@ -1,12 +1,12 @@
 
-### **Welcome to _The Undernet_ Wiki**
+### **Welcome to The Undernet Wiki**
 
 This wiki serves as an accompaniment to _The Undernet_, a web-game prototype created as part of the Design and Technology program at Parson's school of Design. It aims to elaborate on the project as a guide, explain its motivations and conception, as well as its shortcomings. In other words, this is a soft research paper parading as both documentation and walk-through for a romantic-tech experiment. 
 
 
 ***
 
-### **What is _The Undernet_?**
+### **What is The Undernet?**
 
 _The Undernet_ is a web game that requires user interaction with the developer tools in order to advance a narrative - a romantic encounter between two computer outcasts, Clippy the Office Assistant and the Internet Explorer. 
 ***
