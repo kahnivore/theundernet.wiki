@@ -13,6 +13,10 @@ _The Undernet_ feels like the perfect title for this game. The idea of what is '
 It felt important to me to go back to basics with this. I'd never made a website before and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta, felt like the right choice as an allusion to the early web thematically relevant to the content. Perhaps more importantly, there was something empowering about doing it this way, deliberately, piece by piece. 
 ***
 
+### Code
+
+My resultant code is extremely messy and not cleverly written which I appreciate to some degree because it demonstrates that you don't need to be able to write perfect code for something to exist or function. I would however like to edit it to be able to store state to be able to 'save' progress on refresh, which will require some restructuring. This feels important because the nature of encouraging players to edit the document means that the game is easy to break. I would also like to edit the code stylistically, to include some story elements, or at least 'flavor' to the code seeing as though I'm encouraging people to look at it. 
+
 ### Why Firefox?
 
 I added an alert at the start of the game that asks players to switch to using Firefox browser if they aren't already doing so. I chose Firefox to because it is open-source and well documented. The game might actually work in other browsers but I haven't tested it, somewhat intentionally. Making this choice feels in keeping with the theoretical underpinning of the project. 
