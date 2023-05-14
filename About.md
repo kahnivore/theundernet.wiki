@@ -1,14 +1,17 @@
  ### Core Concept 
 
 A large part of the motivation for this project was to conduct a personal experiment around the way I engage with technology, to learn things I could've learned years ago but didn't feel I could, and to be more intentional in the future around what technology I choose to use. It's a reminder that I can investigate whatever I don't know and that I have an impact (if only very small) on the shape of future technologies.
+***
 
 ### Title 
 
 _The Undernet_ feels like the perfect title for this game. The idea of what is 'underneath' the internet, or any piece of technology is interesting to me. What is the internet made of? If a document is its body, what are its bones? This can be very easily demonstrated with a simple website by viewing its source code. I've been thinking more and more about the idea of code as translation: the web interface (or any interface) could be viewed as a translation of the code that underlies it. As with any translation, meaning is carried through from one to the other, and imbued in it - culture. In this configuration, the technology we use is significant; as well as the way we write code. What then does it mean to use propriety software owned by large corporations? What does it mean to have Chat GPT write code? 
+***
 
 ### Software
 
 It felt important to me to go back to basics with this. I'd never made a website before and I wanted to understand the building blocks before I looked into using/adding any other tools/libraries that are commonly used today. This kind of 'vanilla' JavaScript, HTML and CSS, the internet trifecta, felt like the right choice as an allusion to the early web thematically relevant to the content. Perhaps more importantly, there was something empowering about doing it this way, deliberately, piece by piece. 
+***
 
 ### Why Firefox?
 
