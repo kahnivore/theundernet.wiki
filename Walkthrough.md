@@ -1,8 +1,10 @@
-The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**).
+Note: I have added TODO's below which are just reminders to add revisions I intend to make to make the game more accessible and explicit
+
+The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**). Click 'ok' to continue. 
 
 ### Prologue - Breaking In:
 
-The title shows, and on-click it changes to a basketball hoop with the 'the' from the title underneath it. This is meant to be a translation of the title, 'the' under a 'net'. The words 'Press F12' are written in this image, which prompts the user to open the developer tools. 
+The title shows, and on-click it changes to a basketball hoop with the 'the' from the title underneath it. This is meant to be a translation of the title, 'the' under a 'net'. The words 'Press F12' are written in this image, which prompts the user to open the developer tools. If nothing happens when you hit 'F12', consult [this guide](https://firefox-source-docs.mozilla.org/devtools-user/). TODO: be more 
 
 In the console panel, **Clippy's brain** can be found. It offers assistance and explains that clicking on the main web page will further narrative as well as prompt Clippy's brain to offer more tips. 
 
