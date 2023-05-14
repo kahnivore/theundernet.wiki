@@ -36,10 +36,10 @@ The ASCII art provided a conceptually relevant aesthetic for the game. The raw t
 
 Thanks to:
 
-jgs for the bed https://ascii.co.uk/art/bed
-ejm for the window https://ascii.co.uk/art/windows
-jrei for the joystick https://ascii.co.uk/art/joystick
-mt for the door https://ascii.co.uk/art/doors
+* jgs for the bed https://ascii.co.uk/art/bed
+* ejm for the window https://ascii.co.uk/art/windows
+* jrei for the joystick https://ascii.co.uk/art/joystick
+* mt for the door https://ascii.co.uk/art/doors
 ***
 
 
