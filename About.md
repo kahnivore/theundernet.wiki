@@ -16,7 +16,7 @@ I added an alert at the start of the game that asks players to switch to using F
 
 ## Why a wiki?
 
-Using a wiki to document the project felt like the neatest possible option. The project is already being housed and deployed from Github and every Github repository comes with a wiki, which means that all the different components of the project are now contained. Wikis are also editable enabling me to keep this documentation up-to-date with any revisions I might make on the game. Lastly, there's something funny and almost satirical about making a wiki for a tiny game - but, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
+Using a wiki to document the project felt like the neatest possible option. The project is already being housed in and deployed from Github, and every Github repository comes with a wiki - which means that all the different components of the project are now contained. Wikis are also editable enabling me to keep this documentation up-to-date with any revisions I might make on the game. Lastly, there's something funny and almost satirical about making a wiki for a tiny game - but, there's a huge argument for thorough documentation in the realm of open-source software - so this choice feels like it adds substance to the project as a whole. 
 
 ## Accessibility 
 
