@@ -1,4 +1,4 @@
-**Note: I have added [TODO:]'s below which are just reminders to add revisions I intend to make to make the game more [accessible](https://github.com/kahnivore/theundernet/wiki/About#accessibility)and explicit 
+**Note: I have added [TODO:]'s below which are just reminders to add revisions I intend to make to make the game more [accessible](https://github.com/kahnivore/theundernet/wiki/About#accessibility) and explicit 
 
 The game starts with an alert letting the user know to use **Firefox browser** (**why Firefox browser**).
 
@@ -42,6 +42,6 @@ Deleting the lights causes the colors on the screen to change. We encounter Clip
 
 ### Epilogue - Conquered by Clippy:
 
-We are redirected to two websites: an Amazon page to a erotic fiction book about Clippy and a list of 2023 tech layoffs of major corporations
+We are redirected to two websites: an Amazon page to a [erotic fiction about Clippy](https://www.amazon.com/Conquered-Clippy-Erotic-Digital-Desires-ebook/dp/B00UJ01WBW) and a [list of 2023 tech layoffs](https://techcrunch.com/2023/05/12/tech-industry-layoffs/) of major corporations
 
 
